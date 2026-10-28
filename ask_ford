@@ -1,0 +1,11 @@
+Character classification functions:
+isalpha
+	libc implementation runs (isupper(c) || islower(c)) check ..
+	.. and takes int c as parameter. Passing int safeguards ..
+	.. against undefined behaviours when EOF (end of file == -1) is ..
+	.. returned. Therefore should I implement my function in ..
+	.. the same way or not?
+isdigit
+isalnum
+isascii
+isprint
