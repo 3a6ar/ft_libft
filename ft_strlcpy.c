@@ -6,7 +6,7 @@
 /*   By: zsemirkh <zsemirkh@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 16:07:20 by zsemirkh          #+#    #+#             */
-/*   Updated: 2026/11/02 16:12:09 by zsemirkh         ###   ########.fr       */
+/*   Updated: 2026/11/02 16:32:27 by zsemirkh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,5 +28,5 @@ size_t  strlcpy(char *dst, const char *src, size_t size)
 		return (ft_strlen(src));
 	}
 	else
-		return (0);
+		return (ft_strlen(src));
 }
