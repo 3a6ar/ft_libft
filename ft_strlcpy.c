@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strlcpy.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: zsemirkh <zsemirkh@student.42lisboa.com>   +#+  +:+       +#+        */
+/*   By: zsemirkh <zsemirkh@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 16:07:20 by zsemirkh          #+#    #+#             */
-/*   Updated: 2026/11/02 16:07:22 by zsemirkh         ###   ########.fr       */
+/*   Updated: 2026/11/02 16:12:09 by zsemirkh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,11 +17,16 @@ size_t  strlcpy(char *dst, const char *src, size_t size)
 	int	i;
 
 	i = 0;
-	while (i < size)
+	if (size > 0)
 	{
-		dst[i] = src[i];
-		i++;
+		while (i < size)
+		{
+			dst[i] = src[i];
+			i++;
+		}
+		src[i] = '\0';
+		return (ft_strlen(src));
 	}
-	src[i] = '\0';
-	return (ft_strlen(src));
+	else
+		return (0);
 }
