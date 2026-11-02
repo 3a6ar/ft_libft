@@ -1,24 +1,39 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_strlen.c                                        :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: zsemirkh <zsemirkh@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/02 14:55:04 by zsemirkh          #+#    #+#             */
+/*   Updated: 2026/11/02 14:55:30 by zsemirkh         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 // #include <stdio.h>
 // #include <string.h>
 
-int	ft_strlen(char *s)
+size_t	ft_strlen(const char *_Nonnull s)
 {
-	int	i;
+	size_t	len;
 
-	i = 0;
-	while (s[i] != '\0')
-		i++;
-	return (i);
+	len = 0;
+	while (*s)
+	{
+		len++;
+		s++;
+	}
+	return (len);
 }
 
 /* int	main(void)
 {
-	int x = ft_strlen("Hello");
-	int y = strlen("Hello");
-	printf("%d\n", x);
-	printf("%d\n", y);
-	x = ft_strlen(NULL);
-	y = ft_strlen(NULL);
-	printf("%d\n", y);
-	printf("%d\n", x);
+	size_t x = ft_strlen("Hello");
+	size_t y = strlen("Hello");
+	printf("%zu\n", x);
+	printf("%zu\n", y);
+	// x = ft_strlen(NULL);
+	// printf("%zu\n", x);
+	// y = strlen(NULL);
+	// printf("%zu\n", y);
 } */
