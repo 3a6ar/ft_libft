@@ -14,6 +14,6 @@ A program in C follows the following compilation steps:
 6. Linker combines multiple object files into a single image (either a shared object or an executable).
 
 Pointer arithmetic performed on pointers which point at different arrays produces undefined behaviour!
-
+Pointer arithmetic on void pointers is illegal!
 
 source // token
