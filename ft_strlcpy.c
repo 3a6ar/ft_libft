@@ -6,13 +6,13 @@
 /*   By: zsemirkh <zsemirkh@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 16:07:20 by zsemirkh          #+#    #+#             */
-/*   Updated: 2026/11/02 16:32:27 by zsemirkh         ###   ########.fr       */
+/*   Updated: 2026/11/05 16:20:10 by zsemirkh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <libft.h>
 
-size_t  strlcpy(char *dst, const char *src, size_t size)
+size_t	strlcpy(char *dst, const char *src, size_t size)
 {
 	int	i;
 

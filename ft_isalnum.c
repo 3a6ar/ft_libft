@@ -6,7 +6,7 @@
 /*   By: zsemirkh <zsemirkh@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/28 13:45:06 by zsemirkh          #+#    #+#             */
-/*   Updated: 2026/10/28 13:51:39 by zsemirkh         ###   ########.fr       */
+/*   Updated: 2026/11/05 16:18:08 by zsemirkh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,5 +14,5 @@
 
 int	ft_isalnum(int c)
 {
-		return (ft_isalpha(c) || ft_isdigit(c));
+	return (ft_isalpha(c) || ft_isdigit(c));
 }

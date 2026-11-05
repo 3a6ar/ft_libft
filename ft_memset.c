@@ -1,11 +1,21 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_memset.c                                        :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: zsemirkh <zsemirkh@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/05 16:18:25 by zsemirkh          #+#    #+#             */
+/*   Updated: 2026/11/05 16:18:41 by zsemirkh         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include "libft.h"
 // #include <string.h>
 // #include <stdio.h>
 
 void	*ft_memset(void *b, int c, size_t len)
 {
-	// The memset() function writes len bytes of value c (converted to 
-	// an unsigned char) to the string b.
 	unsigned char	*ptr;
 
 	ptr = b;
@@ -15,7 +25,5 @@ void	*ft_memset(void *b, int c, size_t len)
 		ptr++;
 		len--;
 	}
-	// The memset() function returns its first argument. I am returning void pointer b,
-	// because its the original memory address.
 	return (b);
 }
