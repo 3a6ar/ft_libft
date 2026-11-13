@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_memcpy.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: zsemirkh <zsemirkh@student.42.fr>          +#+  +:+       +#+        */
+/*   By: zsemirkh <zsemirkh@student.42lisboa.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/05 16:17:47 by zsemirkh          #+#    #+#             */
-/*   Updated: 2026/11/05 16:20:27 by zsemirkh         ###   ########.fr       */
+/*   Updated: 2026/11/13 13:05:54 by zsemirkh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,9 @@ void	*ft_memcpy(void *dst, const void *src, size_t n)
 {
 	char		*d;
 	const char	*s;
-	
+
+	d = (char)dst;
+	s = (const char)src;
 	while (n > 0)
 	{
 		*d = *s;
