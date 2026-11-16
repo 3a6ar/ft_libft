@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strjoin.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: zsemirkh <zsemirkh@student.42lisboa.com    +#+  +:+       +#+        */
+/*   By: zsemirkh <zsemirkh@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/11 21:24:58 by zsemirkh          #+#    #+#             */
-/*   Updated: 2026/11/11 21:58:05 by zsemirkh         ###   ########.fr       */
+/*   Updated: 2026/11/16 16:32:45 by zsemirkh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,33 +27,35 @@ static size_t	ft_strlen(const char *_Nonnull s)
 	return (len);
 }
 
-char    *ft_strjoin(char const *s1, char const *s2)
+char	*ft_strjoin(char const *s1, char const *s2)
 {
-    int dst_len = (int)ft_strlen(s1) + (int)ft_strlen(s2);
-    char *dst;
-    char *tmp;
-    dst = (char *)malloc(sizeof(char) * (dst_len + 1));
-    tmp = dst;
-    if (!dst)
-        return (NULL);
-    else
-    {
-        while (dst_len > 0)
-        {
-            while (*s1)
-            {
-                *dst++ = *s1++;
-                dst_len--;
-            }
-            while (*s2)
-            {
-                *dst++ = *s2++;
-                dst_len--;
-            }
-        }
-        *dst = '\0';
-        return (tmp);
-    }
+	int		dst_len;
+	char	*dst;
+	char	*tmp;
+
+	dst_len = (int)ft_strlen(s1) + (int)ft_strlen(s2);
+	dst = (char *)malloc(sizeof(char) * (dst_len + 1));
+	if (!dst)
+		return (NULL);
+	else
+	{
+		tmp = dst;
+		while (dst_len > 0)
+		{
+			while (*s1)
+			{
+				*dst++ = *s1++;
+				dst_len--;
+			}
+			while (*s2)
+			{
+				*dst++ = *s2++;
+				dst_len--;
+			}
+		}
+		*dst = '\0';
+		return (tmp);
+	}
 }
 
 /* int    main(void)
