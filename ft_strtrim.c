@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strtrim.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: zsemirkh <zsemirkh@student.42.fr>          +#+  +:+       +#+        */
+/*   By: zsemirkh <zsemirkh@student.42lisboa.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/16 16:33:13 by zsemirkh          #+#    #+#             */
-/*   Updated: 2026/11/16 18:40:31 by zsemirkh         ###   ########.fr       */
+/*   Created: 2026/11/12 14:09:38 by zsemirkh          #+#    #+#             */
+/*   Updated: 2026/11/19 22:37:06 by zsemirkh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
