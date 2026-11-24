@@ -6,12 +6,11 @@
 /*   By: zsemirkh <zsemirkh@student.42lisboa.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 13:42:42 by zsemirkh          #+#    #+#             */
-/*   Updated: 2026/11/23 13:52:38 by zsemirkh         ###   ########.fr       */
+/*   Updated: 2026/11/24 10:04:27 by zsemirkh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stdlib.h>
 
 char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 {

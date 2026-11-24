@@ -3,18 +3,17 @@
 /*                                                        :::      ::::::::   */
 /*   ft_atoi.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: zsemirkh <zsemirkh@student.42.fr>          +#+  +:+       +#+        */
+/*   By: zsemirkh <zsemirkh@student.42lisboa.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/05 18:27:18 by zsemirkh          #+#    #+#             */
-/*   Updated: 2026/11/05 19:06:56 by zsemirkh         ###   ########.fr       */
+/*   Updated: 2026/11/23 22:54:17 by zsemirkh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-// #include <stdlib.h>
 // #include <stdio.h>
 
-int static	ft_isspace(int c)
+static int	ft_isspace(int c)
 {
 	return ((c >= 9 && c <= 13) || c == 32);
 }

@@ -6,12 +6,11 @@
 /*   By: zsemirkh <zsemirkh@student.42lisboa.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 21:14:37 by zsemirkh          #+#    #+#             */
-/*   Updated: 2026/11/11 21:23:58 by zsemirkh         ###   ########.fr       */
+/*   Updated: 2026/11/24 10:06:38 by zsemirkh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stdlib.h>
 // #include <stdio.h>
 
 char	*ft_substr(char const *s, unsigned int start, size_t len)

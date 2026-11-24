@@ -3,29 +3,15 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strjoin.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: zsemirkh <zsemirkh@student.42.fr>          +#+  +:+       +#+        */
+/*   By: zsemirkh <zsemirkh@student.42lisboa.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/11 21:24:58 by zsemirkh          #+#    #+#             */
-/*   Updated: 2026/11/16 16:32:45 by zsemirkh         ###   ########.fr       */
+/*   Updated: 2026/11/24 10:02:41 by zsemirkh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stdlib.h>
 // #include <stdio.h>
-
-static size_t	ft_strlen(const char *_Nonnull s)
-{
-	size_t	len;
-
-	len = 0;
-	while (*s)
-	{
-		len++;
-		s++;
-	}
-	return (len);
-}
 
 char	*ft_strjoin(char const *s1, char const *s2)
 {

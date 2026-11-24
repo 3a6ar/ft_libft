@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   ft_split.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: zsemirkh <zsemirkh@student.42lisboa.com>   +#+  +:+       +#+        */
+/*   By: zsemirkh <zsemirkh@student.42lisboa.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 12:40:27 by zsemirkh          #+#    #+#             */
-/*   Updated: 2026/11/20 12:40:28 by zsemirkh         ###   ########.fr       */
+/*   Updated: 2026/11/24 09:59:48 by zsemirkh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdlib.h>
+#include "libft.h"
 
 static size_t    ft_count_strings(char const *s, char delim)
 {
