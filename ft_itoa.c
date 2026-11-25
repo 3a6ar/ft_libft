@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_itoa.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: zsemirkh <zsemirkh@student.42lisboa.com    +#+  +:+       +#+        */
+/*   By: zsemirkh <zsemirkh@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 13:00:16 by zsemirkh          #+#    #+#             */
-/*   Updated: 2026/11/23 22:59:13 by zsemirkh         ###   ########.fr       */
+/*   Updated: 2026/11/25 12:49:43 by zsemirkh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,7 +35,7 @@ char	*ft_itoa(int n)
 {
 	char	*str;
 	long	nb;
-	int	len;
+	int		len;
 
 	nb = n;
 	len = ft_int_len(nb);
