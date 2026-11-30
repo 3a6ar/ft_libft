@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_split.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: zsemirkh <zsemirkh@student.42.fr>          +#+  +:+       +#+        */
+/*   By: zsemirkh <zsemirkh@student.42lisboa.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/20 12:40:27 by zsemirkh          #+#    #+#             */
-/*   Updated: 2026/11/25 12:59:16 by zsemirkh         ###   ########.fr       */
+/*   Created: 2026/11/26 19:47:20 by zsemirkh          #+#    #+#             */
+/*   Updated: 2026/11/26 19:47:21 by zsemirkh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -42,21 +42,21 @@ static char	**ft_alloc_array(size_t count)
 static char	*ft_alloc_string(char const *s, char delim)
 {
 	size_t	i;
-	size_t	l;
+	size_t	len;
 	char	*string;
 
 	i = 0;
-	l = 0;
-	while (s[l] && s[l] != delim)
-		l++;
-	string = malloc(sizeof(char) * (l + 1));
+	len = 0;
+	while (s[len] && s[len] != delim)
+		len++;
+	string = malloc(sizeof(char) * (len + 1));
 	if (!string)
 		return (NULL);
-	while (l > 0)
+	while (len > 0)
 	{
 		string[i] = s[i];
 		i++;
-		l--;
+		len--;
 	}
 	string[i] = '\0';
 	return (string);
@@ -92,16 +92,16 @@ static char	**ft_populate(char **arr, char const *s, char delim, size_t count)
 
 char	**ft_split(char const *s, char c)
 {
-	size_t	l;
+	size_t	len;
 	char	**arr;
 
 	if (!s)
 		return (NULL);
-	l = ft_count_strings(s, c);
-	arr = ft_alloc_array(l);
+	len = ft_count_strings(s, c);
+	arr = ft_alloc_array(len);
 	if (arr)
 	{
-		arr = ft_populate_array(arr, s, c, l);
+		arr = ft_populate(arr, s, c, len);
 		return (arr);
 	}
 	else

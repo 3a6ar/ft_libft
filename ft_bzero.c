@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_bzero.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: zsemirkh <zsemirkh@student.42.fr>          +#+  +:+       +#+        */
+/*   By: zsemirkh <zsemirkh@student.42lisboa.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/05 18:17:48 by zsemirkh          #+#    #+#             */
-/*   Updated: 2026/11/05 18:26:38 by zsemirkh         ###   ########.fr       */
+/*   Created: 2026/11/25 16:36:38 by zsemirkh          #+#    #+#             */
+/*   Updated: 2026/11/25 16:36:40 by zsemirkh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,4 +35,10 @@ void	ft_bzero(void *s, size_t n)
 	while (i < 4)
 		printf("%i ", arr[i++]);
 	printf("\n");
+	// bzero(arr, sizeof(int)*4);
+	// printf("\n");
+	// i = 0;
+	// while (i < 4)
+	// 	printf("%i ", arr[i++]);
+	// printf("\n");
 } */

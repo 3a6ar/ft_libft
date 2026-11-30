@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstdelone.c                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: zsemirkh <zsemirkh@student.42lisboa.com    +#+  +:+       +#+        */
+/*   By: zsemirkh <zsemirkh@student.42lisboa.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/24 21:19:11 by zsemirkh          #+#    #+#             */
-/*   Updated: 2026/11/24 22:38:09 by zsemirkh         ###   ########.fr       */
+/*   Created: 2026/11/26 19:41:09 by zsemirkh          #+#    #+#             */
+/*   Updated: 2026/11/26 19:41:10 by zsemirkh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

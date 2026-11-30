@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_memcmp.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: zsemirkh <zsemirkh@student.42.fr>          +#+  +:+       +#+        */
+/*   By: zsemirkh <zsemirkh@student.42lisboa.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/05 18:01:06 by zsemirkh          #+#    #+#             */
-/*   Updated: 2026/11/16 16:26:54 by zsemirkh         ###   ########.fr       */
+/*   Created: 2026/11/25 20:52:01 by zsemirkh          #+#    #+#             */
+/*   Updated: 2026/11/25 20:52:02 by zsemirkh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,6 +19,8 @@ int	ft_memcmp(const void *s1, const void *s2, size_t n)
 	const unsigned char	*temp_s1;
 	const unsigned char	*temp_s2;
 
+	if (n == 0)
+		return (0);
 	temp_s1 = (const unsigned char *)s1;
 	temp_s2 = (const unsigned char *)s2;
 	while (n-- > 0)

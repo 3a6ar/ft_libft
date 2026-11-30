@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstmap.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: zsemirkh <zsemirkh@student.42.fr>          +#+  +:+       +#+        */
+/*   By: zsemirkh <zsemirkh@student.42lisboa.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/24 23:11:09 by zsemirkh          #+#    #+#             */
-/*   Updated: 2026/11/25 13:39:56 by zsemirkh         ###   ########.fr       */
+/*   Created: 2026/11/26 19:42:05 by zsemirkh          #+#    #+#             */
+/*   Updated: 2026/11/26 19:42:06 by zsemirkh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,17 +18,12 @@ t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 	t_list	*new_node;
 	void	*new_content;
 
-	if (!lst || !f || !del)
+	if (!f || !del)
 		return (NULL);
 	dst = NULL;
 	while (lst)
 	{
 		new_content = f(lst->content);
-		if (!new_content)
-		{
-			ft_lstclear(&dst, del);
-			return (NULL);
-		}
 		new_node = ft_lstnew(new_content);
 		if (!new_node)
 		{

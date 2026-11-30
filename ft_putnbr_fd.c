@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_putnbr_fd.c                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: zsemirkh <zsemirkh@student.42.fr>          +#+  +:+       +#+        */
+/*   By: zsemirkh <zsemirkh@student.42lisboa.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/20 12:45:42 by zsemirkh          #+#    #+#             */
-/*   Updated: 2026/11/20 12:58:28 by zsemirkh         ###   ########.fr       */
+/*   Created: 2026/11/26 19:46:02 by zsemirkh          #+#    #+#             */
+/*   Updated: 2026/11/26 19:46:03 by zsemirkh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

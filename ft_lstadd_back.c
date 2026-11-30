@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstadd_back.c                                   :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: zsemirkh <zsemirkh@student.42lisboa.com    +#+  +:+       +#+        */
+/*   By: zsemirkh <zsemirkh@student.42lisboa.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/24 20:52:20 by zsemirkh          #+#    #+#             */
-/*   Updated: 2026/11/24 21:17:58 by zsemirkh         ###   ########.fr       */
+/*   Created: 2026/11/26 19:40:05 by zsemirkh          #+#    #+#             */
+/*   Updated: 2026/11/26 19:40:06 by zsemirkh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

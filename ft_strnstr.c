@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strnstr.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: zsemirkh <zsemirkh@student.42.fr>          +#+  +:+       +#+        */
+/*   By: zsemirkh <zsemirkh@student.42lisboa.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/03 18:44:34 by zsemirkh          #+#    #+#             */
-/*   Updated: 2026/11/03 19:40:12 by zsemirkh         ###   ########.fr       */
+/*   Created: 2026/11/25 21:08:41 by zsemirkh          #+#    #+#             */
+/*   Updated: 2026/11/25 21:08:42 by zsemirkh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,21 +19,21 @@ char	*ft_strnstr(const char *big, const char *little, size_t len)
 	const char	*haystack;
 	const char	*needle;
 	const char	*current;
-	size_t		templen;
+	size_t		temp_len;
 
 	if (!*little)
 		return ((char *)big);
 	haystack = big;
 	while (*haystack && len > 0)
 	{
-		templen = len;
+		temp_len = len;
 		needle = little;
 		current = haystack;
-		while (*haystack == *needle && *needle && templen > 0)
+		while (*haystack == *needle && *needle && temp_len > 0)
 		{
 			haystack++;
 			needle++;
-			templen--;
+			temp_len--;
 		}
 		if (!*needle)
 			return ((char *)current);
@@ -47,4 +47,6 @@ char	*ft_strnstr(const char *big, const char *little, size_t len)
 {
 	printf("%s\n", strnstr("Hello World!", "lo", 4));
 	printf("%s\n", ft_strnstr("Hello World!", "lo", 4));
+	printf("%s\n", strnstr("Hello World!", "lo", 13));
+	printf("%s\n", ft_strnstr("Hello World!", "lo", 13));
 } */

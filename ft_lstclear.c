@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstclear.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: zsemirkh <zsemirkh@student.42lisboa.com    +#+  +:+       +#+        */
+/*   By: zsemirkh <zsemirkh@student.42lisboa.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/24 22:39:21 by zsemirkh          #+#    #+#             */
-/*   Updated: 2026/11/24 22:58:18 by zsemirkh         ###   ########.fr       */
+/*   Created: 2026/11/26 19:40:43 by zsemirkh          #+#    #+#             */
+/*   Updated: 2026/11/26 19:40:44 by zsemirkh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

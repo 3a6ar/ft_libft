@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_memchr.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: zsemirkh <zsemirkh@student.42.fr>          +#+  +:+       +#+        */
+/*   By: zsemirkh <zsemirkh@student.42lisboa.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/05 17:48:29 by zsemirkh          #+#    #+#             */
-/*   Updated: 2026/11/05 18:00:35 by zsemirkh         ###   ########.fr       */
+/*   Created: 2026/11/25 20:48:27 by zsemirkh          #+#    #+#             */
+/*   Updated: 2026/11/25 20:48:29 by zsemirkh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,7 +21,7 @@ void	*ft_memchr(const void *s, int c, size_t n)
 	temp_s = (const unsigned char *)s;
 	while (n-- > 0)
 	{
-		if (*temp_s == c)
+		if (*temp_s == (unsigned char)c)
 			return ((void *)temp_s);
 		temp_s++;
 	}

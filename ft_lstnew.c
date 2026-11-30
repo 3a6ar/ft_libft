@@ -3,17 +3,12 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstnew.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: zsemirkh <zsemirkh@student.42lisboa.com    +#+  +:+       +#+        */
+/*   By: zsemirkh <zsemirkh@student.42lisboa.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/24 10:25:49 by zsemirkh          #+#    #+#             */
-/*   Updated: 2026/11/24 18:25:03 by zsemirkh         ###   ########.fr       */
+/*   Created: 2026/11/26 19:42:37 by zsemirkh          #+#    #+#             */
+/*   Updated: 2026/11/26 19:42:37 by zsemirkh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
-/* Allocates memory (using malloc(3)) and returns
-a new node. The ’content’ member variable is
-initialized with the given parameter ’content’.
-The variable ’next’ is initialized to NULL. */
 
 #include "libft.h"
 

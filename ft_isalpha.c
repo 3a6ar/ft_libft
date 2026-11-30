@@ -3,16 +3,16 @@
 /*                                                        :::      ::::::::   */
 /*   ft_isalpha.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: zsemirkh <zsemirkh@student.42.fr>          +#+  +:+       +#+        */
+/*   By: zsemirkh <zsemirkh@student.42lisboa.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/10/27 14:53:55 by zsemirkh          #+#    #+#             */
-/*   Updated: 2026/11/05 16:17:29 by zsemirkh         ###   ########.fr       */
+/*   Created: 2026/11/26 19:38:24 by zsemirkh          #+#    #+#             */
+/*   Updated: 2026/11/26 19:38:25 by zsemirkh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-// #include <stdio.h>
-// #include <ctype.h>
 #include "libft.h"
+// #include <ctype.h>
+// #include <stdio.h>
 
 static int	ft_isupper(int c)
 {
@@ -31,6 +31,6 @@ int	ft_isalpha(int c)
 
 /* int	main(void)
 {
-	printf("%d\n", ft_isalpha('5'));
-	printf("%d\n", isalpha('5'));
+	printf("%d\n", ft_isalpha('-'));
+	printf("%d\n", isalpha('-'));
 } */

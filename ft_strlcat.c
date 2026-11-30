@@ -1,42 +1,38 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   0_ft_strlcat.c                                     :+:      :+:    :+:   */
+/*   ft_strlcat.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: zsemirkh <zsemirkh@student.42.fr>          +#+  +:+       +#+        */
+/*   By: zsemirkh <zsemirkh@student.42lisboa.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/02 16:08:58 by zsemirkh          #+#    #+#             */
-/*   Updated: 2026/11/03 17:14:02 by zsemirkh         ###   ########.fr       */
+/*   Created: 2026/11/26 19:50:36 by zsemirkh          #+#    #+#             */
+/*   Updated: 2026/11/26 19:50:37 by zsemirkh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
+// #include <stdio.h>
 
-size_t	strlcat(char *dst, const char *src, size_t size)
+size_t	ft_strlcat(char *dst, const char *src, size_t size)
 {
-	const char	*ogdst;
-	const char	*ogsrc;
-	size_t		n;
-	size_t		destlen;
+	size_t		dst_len;
+	size_t		src_len;
 
-	ogdst = dst;
-	ogsrc = src;
-	n = size;
-	while (n-- != 0 && *dst)
-		dst++;
-	destlen = dst - ogdst;
-	n = size - destlen;
-	if (n-- == 0)
-		return (destlen + strlen(src));
-	while (*src)
-	{
-		if (n-- != 0)
-		{
-			*dst == *src;
-			dst++;
-		}
-		src++;
-	}
-	*dst = '\0';
-	return (destlen + (src - ogsrc));
+	src_len = ft_strlen(src);
+	dst_len = 0;
+	while (dst_len < size && dst[dst_len])
+		dst_len++;
+	if (size <= dst_len)
+		return (size + src_len);
+	ft_strlcpy(dst + dst_len, src, size - dst_len);
+	return (dst_len + src_len);
 }
+
+/* int	main(void)
+{
+	char	dst[] = {"Hello "};
+	char	*src = "world";
+
+	ft_strlcat(dst, src, 14);
+	printf("%s\n", dst);
+} */

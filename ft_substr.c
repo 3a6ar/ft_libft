@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_substr.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: zsemirkh <zsemirkh@student.42lisboa.com    +#+  +:+       +#+        */
+/*   By: zsemirkh <zsemirkh@student.42lisboa.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/09 21:14:37 by zsemirkh          #+#    #+#             */
-/*   Updated: 2026/11/24 10:06:38 by zsemirkh         ###   ########.fr       */
+/*   Created: 2026/11/26 20:00:39 by zsemirkh          #+#    #+#             */
+/*   Updated: 2026/11/26 20:00:40 by zsemirkh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,24 +16,29 @@
 char	*ft_substr(char const *s, unsigned int start, size_t len)
 {
 	char	*dst;
-	int		i;
+	size_t	s_len;
+	size_t	substr_len;
 
-	dst = (char *)malloc(sizeof(char) * (len - start + 1));
-	i = 0;
+	if (!s)
+		return (NULL);
+	s_len = ft_strlen(s);
+	if (start >= s_len)
+		return (ft_strdup(""));
+	substr_len = s_len - start;
+	if (len > substr_len)
+		len = substr_len;
+	dst = malloc(sizeof(char) * (len + 1));
 	if (!dst)
 		return (NULL);
-	while (len > 0)
-	{
-		dst[i] = s[start];
-		i++;
-		start++;
-		len--;
-	}
-	dst[i] = '\0';
+	ft_strlcpy(dst, s + start, len + 1);
 	return (dst);
 }
 
 /* int	main(void)
 {
-	printf("%s\n", ft_substr("Hello World!", 3, -4));
+	char *ft_s;
+
+	ft_s = ft_substr("Hello World!", 3, -4);
+	printf("%s\n", ft_s);
+	free(ft_s);
 } */

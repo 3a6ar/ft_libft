@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_memset.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: zsemirkh <zsemirkh@student.42.fr>          +#+  +:+       +#+        */
+/*   By: zsemirkh <zsemirkh@student.42lisboa.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/05 16:18:25 by zsemirkh          #+#    #+#             */
-/*   Updated: 2026/11/05 16:18:41 by zsemirkh         ###   ########.fr       */
+/*   Created: 2026/11/25 16:29:39 by zsemirkh          #+#    #+#             */
+/*   Updated: 2026/11/25 16:29:40 by zsemirkh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,16 +14,25 @@
 // #include <string.h>
 // #include <stdio.h>
 
-void	*ft_memset(void *b, int c, size_t len)
+void	*ft_memset(void *s, int c, size_t n)
 {
 	unsigned char	*ptr;
 
-	ptr = b;
-	while (len > 0)
+	ptr = s;
+	while (n > 0)
 	{
-		*ptr = c;
+		*ptr = (unsigned char)c;
 		ptr++;
-		len--;
+		n--;
 	}
-	return (b);
+	return (s);
 }
+
+/* int	main(void)
+{
+	char	ft_s[10];
+	char	s[10];
+
+	printf("%s\n", (char *)ft_memset(ft_s, 42, 5));
+	printf("%s\n", (char *)memset(s, 42, 5));
+} */

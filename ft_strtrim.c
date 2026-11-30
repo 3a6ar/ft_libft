@@ -3,14 +3,15 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strtrim.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: zsemirkh <zsemirkh@student.42lisboa.com    +#+  +:+       +#+        */
+/*   By: zsemirkh <zsemirkh@student.42lisboa.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/12 14:09:38 by zsemirkh          #+#    #+#             */
-/*   Updated: 2026/11/19 22:37:06 by zsemirkh         ###   ########.fr       */
+/*   Created: 2026/11/26 19:58:40 by zsemirkh          #+#    #+#             */
+/*   Updated: 2026/11/26 19:58:41 by zsemirkh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
+// #include <stdio.h>
 
 char	*ft_strtrim(char const *s1, char const *set)
 {
@@ -29,12 +30,10 @@ char	*ft_strtrim(char const *s1, char const *set)
 	while ((end > start) && s1[end] && ft_strchr(set, s1[end]))
 		end--;
 	dst = ft_substr(s1, start, (end - start + 1));
-	if (!dst)
-		return (NULL);
 	return (dst);
 }
 
 /* int	main(void)
 {
-	printf("%s\n", ft_strtrim("a", NULL));
+	printf("%s\n", ft_strtrim("aaaaHalloWordldddddd", "ald"));
 } */

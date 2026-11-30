@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strdup.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: zsemirkh <zsemirkh@student.42lisboa.com    +#+  +:+       +#+        */
+/*   By: zsemirkh <zsemirkh@student.42lisboa.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/05 19:47:47 by zsemirkh          #+#    #+#             */
-/*   Updated: 2026/11/24 10:01:19 by zsemirkh         ###   ########.fr       */
+/*   Created: 2026/11/26 19:49:41 by zsemirkh          #+#    #+#             */
+/*   Updated: 2026/11/26 19:49:42 by zsemirkh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
